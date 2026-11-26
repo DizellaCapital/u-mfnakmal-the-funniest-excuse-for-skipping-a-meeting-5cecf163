@@ -15,6 +15,7 @@ EXCUSE = (
     "last three attendees combined. I'd do it again."
 )
 
+# Form: bold claim, then undercut, then a defiant closer (WINNING-PATTERN §i/§j).
 MAX_CHARS = 200
 
 
